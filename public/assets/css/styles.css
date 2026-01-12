@@ -1,0 +1,488 @@
+
+
+:root {
+    --primary-color: #2c3e50;    /* Dark blue */
+    --accent-color: #d4af37;     /* Gold */
+    --text-color: #333;          /* Dark gray */
+    --light-bg: #f8f9fa;         /* Light gray */
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.header {
+    background: var(--primary-color);
+    color: white;
+    padding: 20px 0;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.contact-info {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* Navigation */
+.navbar {
+    background: var(--accent-color);
+    padding: 15px 0;
+}
+
+.nav-center {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.nav-list a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Carousel */
+.hero-carousel {
+    height: 450px;
+}
+
+.hero-carousel .carousel-item {
+    height: 450px;
+}
+
+.hero-carousel .carousel-item img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-carousel .carousel-caption {
+    background: rgba(44, 62, 80, 0.8);
+    padding: 40px;
+    border-radius: 10px;
+    bottom: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    max-width: 800px;
+}
+
+.hero-carousel .carousel-caption h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero-carousel .carousel-caption p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.carousel-indicators button {
+    background-color: var(--accent-color);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: var(--accent-color);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+}
+
+/* Buttons */
+.btn-primary {
+    background: var(--accent-color);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background: #b8941f;
+    color: white;
+    text-decoration: none;
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.btn-secondary:hover {
+    background: var(--primary-color);
+    color: white;
+    text-decoration: none;
+}
+
+/* Page Hero Sections */
+.about-hero,
+.services-hero,
+.contact-hero {
+    background: var(--primary-color);
+    color: white;
+    padding: 80px 0;
+}
+
+.about-hero h1,
+.services-hero h1,
+.contact-hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-hero .lead,
+.services-hero .lead,
+.contact-hero .lead {
+    font-size: 1.3rem;
+    opacity: 0.9;
+}
+
+/* About Content */
+.about-content {
+    padding: 80px 0;
+    background: white;
+}
+
+.about-content h2 {
+    color: var(--primary-color);
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+}
+
+.about-content p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Services Section */
+.services {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.services h3 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: var(--primary-color);
+}
+
+/* Contact Content */
+.contact-content {
+    padding: 80px 0;
+    background: white;
+}
+
+.contact-content .card {
+    margin-bottom: 30px;
+}
+
+.contact-content .form-control {
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 1rem;
+}
+
+.contact-content .form-control:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+/* Bootstrap Card Styling */
+.card {
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.card-title {
+    color: var(--primary-color);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.card-text {
+    margin-bottom: 10px;
+}
+
+.btn-outline-primary {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: white;
+}
+
+/* Stats Section */
+.stats {
+    background: var(--light-bg);
+    padding: 40px 0;
+}
+
+.stats h4 {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    margin-bottom: 10px;
+}
+
+.stats p {
+    font-size: 1.1rem;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* About Section */
+.about {
+    padding: 60px 0;
+    background: white;
+}
+
+.about h3 {
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.about ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.about ul li {
+    padding: 5px 0;
+    position: relative;
+    padding-left: 25px;
+}
+
+.about ul li:before {
+    content: "✓";
+    color: var(--accent-color);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Contact Section */
+.contact {
+    background: var(--primary-color);
+    color: white;
+    padding: 60px 0;
+}
+
+.contact h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+/* Footer */
+.footer {
+    background: #333;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer .container {
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.footer p {
+    margin: 5px 0;
+}
+
+/* Login & Register Forms */
+.login-section,
+.register-section {
+    padding: 60px 0;
+    background: #f8f9fa;
+    min-height: 70vh;
+}
+
+.login-card,
+.register-card {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e9ecef;
+}
+
+.login-card h2,
+.register-card h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 2rem;
+}
+
+.login-card p,
+.register-card p {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: var(--text-color);
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.2);
+}
+
+.form-check {
+    margin-bottom: 15px;
+}
+
+.form-check-input {
+    margin-right: 8px;
+}
+
+.form-check-label {
+    font-size: 0.9rem;
+    color: var(--text-color);
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.text-primary {
+    color: var(--accent-color) !important;
+    text-decoration: none;
+}
+
+.text-primary:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-list {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .hero-carousel .carousel-caption h2 {
+        font-size: 2rem;
+    }
+    
+    .logo {
+        font-size: 1.5rem;
+    }
+    
+    .contact-info {
+        text-align: left;
+        margin-top: 10px;
+    }
+    
+    .hero-carousel {
+        height: 350px;
+    }
+    
+    .hero-carousel .carousel-item {
+        height: 350px;
+    }
+    
+    .hero-carousel .carousel-caption {
+        bottom: 20px;
+        padding: 20px;
+        width: 90%;
+    }
+    
+    .login-card,
+    .register-card {
+        padding: 30px 20px;
+    }
+    
+    .about-hero h1,
+    .services-hero h1,
+    .contact-hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .about-hero,
+    .services-hero,
+    .contact-hero {
+        padding: 60px 0;
+    }
+    
+    .about-content,
+    .services,
+    .contact-content {
+        padding: 60px 0;
+    }
+}
